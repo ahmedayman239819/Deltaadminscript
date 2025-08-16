@@ -1,0 +1,2 @@
+# Deltaadminscript
+Deltaadmin
